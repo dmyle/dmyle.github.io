@@ -1,8 +1,4 @@
-# Portfolio Site (Static)
-
-A simple static portfolio website for **John Kyle J. Desamparo**.
-
-This project is plain HTML/CSS/JS, so there is no build step. It is ready to host as a static site, including on **GitHub Pages**.
+# Portfolio Site
 
 ## Project structure
 
