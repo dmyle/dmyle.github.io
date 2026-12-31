@@ -162,7 +162,7 @@ function initCarousel(carousel) {
       dot.classList.toggle('is-active', active);
       dot.setAttribute('aria-current', active ? 'true' : 'false');
     });
-    if (counter) counter.textContent = `${index + 1} / ${slides.length}`;
+    if (counter) counter.textContent = `${String(index + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
     if (status) status.textContent = `${label}: slide ${index + 1} of ${slides.length}`;
   }
 
