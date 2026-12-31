@@ -6,7 +6,8 @@
 .
 ├── index.html          # Main page content
 ├── styles.css          # Site styling
-├── script.js           # Small UI behavior (mobile menu, carousels, footer year)
+├── script.js           # UI behavior (mobile menu, scrollspy, carousels, lightbox, reveals, copy email)
+├── fonts/              # Self-hosted Fraunces, DM Sans, JetBrains Mono (woff2)
 ├── images/             # Profile photo and project screenshots
 └── resources/
     ├── cv-summary.md   # Portfolio/CV content draft
