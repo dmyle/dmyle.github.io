@@ -421,12 +421,8 @@ a:focus-visible {
   object-position: center center;
   filter: contrast(1.02) saturate(1.03);
   transform: scale(1.08);
-  transition: transform 220ms ease;
 }
 
-.portrait-frame:hover .portrait {
-  transform: scale(1.12);
-}
 
 /* Offset orange ring */
 .portrait-frame::before {
