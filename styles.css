@@ -364,7 +364,7 @@ a:focus-visible {
 }
 
 .hero-copy h1 {
-  font-size: clamp(2.2rem, 5.2vw, 4rem);
+  font-size: clamp(2rem, 4.4vw, 3.4rem);
   line-height: 1.08;
   letter-spacing: -0.04em;
   font-weight: 700;
@@ -557,6 +557,29 @@ a:focus-visible {
   flex-direction: column;
   align-items: flex-start;
   gap: 0.95rem;
+}
+
+.project-figure {
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #0d0d0c;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18);
+}
+
+.project-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.project-figure figcaption {
+  padding: 0.8rem 1rem;
+  font-size: 0.82rem;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  background: var(--bg-elev);
 }
 
 .tags {
@@ -838,7 +861,7 @@ a:focus-visible {
 
 /* Certifications */
 .cert-card {
-  max-width: 760px;
+  max-width: none;
   padding: 1.5rem 1.5rem 1.35rem;
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -968,6 +991,52 @@ a:focus-visible {
   font-size: 0.84rem;
   line-height: 1.65;
   color: var(--soft);
+}
+
+.cert-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  column-gap: 2.5rem;
+  row-gap: 1.25rem;
+  align-items: center;
+}
+
+.cert-layout .section-head {
+  grid-column: 1 / -1;
+  margin-bottom: 1.25rem;
+}
+
+.cert-showcase-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  justify-self: stretch;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background:
+    linear-gradient(180deg, rgba(242, 138, 26, 0.2) 0%, rgba(242, 138, 26, 0) 100%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 40%),
+    var(--bg-elev);
+  overflow: hidden;
+}
+
+.cert-badge-link {
+  display: block;
+  width: min(160px, 100%);
+  transition: transform var(--transition);
+}
+
+.cert-badge-link:hover {
+  transform: translateY(-3px);
+}
+
+.cert-badge-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
 }
 
 /* Contact */
@@ -1161,8 +1230,14 @@ body.lightbox-open {
 @media (max-width: 980px) {
   .hero-layout,
   .project-grid,
-  .about-grid {
+  .about-grid,
+  .cert-layout {
     grid-template-columns: 1fr;
+  }
+
+  .cert-showcase-item,
+  .cert-badge-slot {
+    display: none;
   }
 
   .portrait-card {
