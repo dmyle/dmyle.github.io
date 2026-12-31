@@ -369,6 +369,21 @@
   }
 
   // --------------------------------------------------------------------------
+  // Pause the ticker marquee while it is offscreen
+  // --------------------------------------------------------------------------
+  const ticker = document.querySelector(".ticker");
+  if (ticker && "IntersectionObserver" in window) {
+    new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          ticker.classList.toggle("is-offscreen", !entry.isIntersecting);
+        });
+      },
+      { rootMargin: "80px" },
+    ).observe(ticker);
+  }
+
+  // --------------------------------------------------------------------------
   // Copy email button
   // --------------------------------------------------------------------------
   const copyBtn = document.querySelector("[data-copy-email]");
